@@ -1,6 +1,6 @@
 """Review restoran di Bulan, satu kalimat: makanannya luar biasa dan
-pemandangan Bumi dari jendela tak ada tandingannya, tapi pelayannya
-melayang-layang dan tagihannya butuh roket untuk dibayar."""
+pemandangan Bumi menakjubkan, tapi pelayannya melayang dan tagihannya
+butuh roket untuk dibayar."""
 
 import os
 from pathlib import Path
